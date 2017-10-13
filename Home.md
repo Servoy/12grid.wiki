@@ -7,6 +7,6 @@ This is the bootstrap 12 grid layout package for making responsive forms. It is 
 
 ![Collapsible Container IMG](https://content.screencast.com/users/paronne/folders/Jing/media/511a6cf8-d7e9-476d-89f7-fd326d1ef27e/2017-10-13_1802.png)
 
-# [Simple Collapsible (next release)](https://github.com/Servoy/12grid/wiki/Simple-Collapsible)
+# [Simple Collapsible (next release)](https://github.com/Servoy/12grid/wiki/Simple-Collapsible-(next-release))
 
 ![Simple Collapsible IMG](https://content.screencast.com/users/paronne/folders/Jing/media/d01973ae-1024-45b1-8ca3-b9f0fe194bbe/2017-10-13_1555.png)
