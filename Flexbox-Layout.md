@@ -17,6 +17,22 @@ If instead you prefer to use the design height of the Table component, wrap the 
 
 ## Nesting Flexbox Layout
 
+You can nest multiple FlexLayout within the **content** section to sub-divide the available height of the content section.
 
+![FlexBox Layout Nested IMG](https://content.screencast.com/users/paronne/folders/Jing/media/a9933fbc-bfa5-4212-91e6-3f2590e243bb/2017-10-19_1821.png)
+
+![FlexBox Layout Nested Outline](https://content.screencast.com/users/paronne/folders/Jing/media/ffd124c9-bfdb-4608-8862-60d570a42379/2017-10-19_1823.png)
+
+In the sample above the available height of the first flexbox layout content is divided in 2 blocks of 50% height using the custom styleClass _half-size_.
+
+<pre>
+.half-size {
+	height: 50%;
+}
+</pre>
+
+## Flexbox Layout and tab/tablesspanel
+
+If you include a tab or tabless panel into the **content** section and you would like to let the panel use all the available height of the content section add a CSS styleClass to the tab or tabless panel component to let the panel use 100% of the height.
 
 ## TODO Flexbox and 12Grid rows and columns
