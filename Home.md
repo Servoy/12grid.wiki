@@ -15,6 +15,10 @@ This is the bootstrap 12 grid layout package for making responsive forms. It is 
 
 ![Centered Container IMG](https://content.screencast.com/users/paronne/folders/Jing/media/51b81936-3780-41b3-b53e-250dcb88aed1/2017-10-13_1814.png)
 
+# [Inline Group Container (next-release)](https://github.com/Servoy/12grid/wiki/Inline-Group-Container-(next-release))
+
+![Inline Group Container IMG](https://content.screencast.com/users/paronne/folders/Jing/media/5912e73e-1736-452d-b8ed-5e9c808b20cf/2017-10-19_1853.png)
+
 # [Flexbox Layout (next-release)](https://github.com/Servoy/12grid/wiki/Flexbox-Layout-(next-release))
 
 ![Flexbobx Layout IMG](https://content.screencast.com/users/paronne/folders/Jing/media/9ada51af-869a-4230-8102-70c0460bf855/2017-10-19_1044.png)
