@@ -3,6 +3,8 @@ The flexbox layout divides the available height in 3 vertical sections, **header
 **IMPORTANT!** The parent container of the flexbox layout MUST have a known height, the flexbox layout is not useful at all if the height of it's top container is 'auto' (which is an unknown value). In case the parent container of the flexbox layout is the Servoy form itself, add a CSS styleClass to the form which will let the form use 100% of the available height.  
 **IMPORTANT!** if the form is nested within another form via a tab/tabless panel, the panel MUST have a known height as well, so that the inner form can use 100% of the panel height.
 
+**IMPORTANT!** The Flexbox layout is using the CSS3 Flexbox layout model. Now days the Flexbox model is largely supported from modern browsers (see [supported browsers](https://caniuse.com/#feat=flexbox)). However there are few known issues with IE and Safari (see the [Known issue](https://caniuse.com/#feat=flexbox) tab). 
+
 
 ![Flexbobx Layout IMG](https://content.screencast.com/users/paronne/folders/Jing/media/9ada51af-869a-4230-8102-70c0460bf855/2017-10-19_1044.png)
 
