@@ -41,5 +41,3 @@ In the sample above the available height of the first flexbox layout content is 
 ## Flexbox Layout and tab/tablesspanel
 
 If you include a tab or tabless panel into the **content** section and you would like to let the panel use all the available height of the content section add a CSS styleClass to the tab or tabless panel component to let the panel use 100% of the height.
-
-## TODO Flexbox and 12Grid rows and columns
