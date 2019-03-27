@@ -18,6 +18,7 @@ You may decide to leave empty the **header** or **footer** section, not necessar
 ## Flexbox Layout and Table Components
 
 When a Servoy Table Component from the [Bootstrap components](https://github.com/Servoy/bootstrapcomponents) package or from the [Servoy Extra](https://github.com/Servoy/servoy-extra-components/wiki/Table) package or from the Servoy NG Grids package is placed within the content section of the flexbox layout as direct child, the table height will use 100% of the available height if the _responsiveHeight_ property is set to 0.
+
 **NOTE** for the Table component from the Servoy Extra package the property _responsiveDynamicHeight_, should be set to _false_ if you wish to use all the available height of the content section; if the _responsiveDynamicHeight_ is set to _true_ the Table will have a max-height equal to the design _responsiveHeight_ property of the Table; the max-height may be smaller than the available height resulting in unused space.
 
 If instead you prefer to use the design height of the Table component, wrap the Table component within a different 12Grid container. However letting the table use a different height than the available height in the content section may result in bad UX for the User since may result in double vertical scrollbars.
