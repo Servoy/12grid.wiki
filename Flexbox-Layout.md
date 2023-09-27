@@ -11,9 +11,9 @@ You may decide to leave empty the **header** or **footer** section, not necessar
 **IMPORTANT!** The parent container of the flexbox layout MUST have a known height, the flexbox layout is not useful at all if the height of it's top container is 'auto' (which is an unknown value). In case the parent container of the flexbox layout is the Servoy form itself, add a CSS styleClass to the form which will let the form use 100% of the available height.  
 **IMPORTANT!** if the form is nested within another form via a tab/tabless panel, the panel MUST have a known height as well, so that the inner form can use 100% of the panel height.
 
-![Flexbobx Layout IMG](https://content.screencast.com/users/paronne/folders/Jing/media/9ada51af-869a-4230-8102-70c0460bf855/2017-10-19_1044.png)
+![Flexbobx Layout IMG](https://github.com/Servoy/12grid/wiki/screenshots/flexbox/2017-10-19_1044.png)
 
-![Flexbox Layout Outline](https://content.screencast.com/users/paronne/folders/Jing/media/23337421-220b-4a39-ba8e-c0becd7efebe/2017-10-19_1029.png)
+![Flexbox Layout Outline](https://github.com/Servoy/12grid/wiki/screenshots/flexbox/2017-10-19_1029.png)
 
 ## Flexbox Layout and Table Components
 
@@ -27,9 +27,9 @@ If instead you prefer to use the design height of the Table component, wrap the 
 
 You can nest multiple FlexLayout within the **content** section to sub-divide the available height of the content section.
 
-![FlexBox Layout Nested IMG](https://content.screencast.com/users/paronne/folders/Jing/media/a9933fbc-bfa5-4212-91e6-3f2590e243bb/2017-10-19_1821.png)
+![FlexBox Layout Nested IMG](https://github.com/Servoy/12grid/wiki/screenshots/flexbox/2017-10-19_1821.png)
 
-![FlexBox Layout Nested Outline](https://content.screencast.com/users/paronne/folders/Jing/media/ffd124c9-bfdb-4608-8862-60d570a42379/2017-10-19_1823.png)
+![FlexBox Layout Nested Outline](https://github.com/Servoy/12grid/wiki/screenshots/flexbox/2017-10-19_1823.png)
 
 In the sample above the available height of the first flexbox layout content is divided in 2 blocks of 50% height using the custom styleClass _half-size_.
 

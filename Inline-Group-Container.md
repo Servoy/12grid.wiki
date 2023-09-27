@@ -10,7 +10,7 @@ You may decide to leave empty the **right** or **left** section, not necessarely
 
 **IMPORTANT!** The parent container of the inline group container MUST have a known width, the inline group container is not useful at all if the width of it's top container is 'auto' (which is an unknown value).
 
-![Inline Group Container Outline](https://content.screencast.com/users/paronne/folders/Jing/media/578d251e-4364-48e2-aa3a-76c97e5d0d80/2017-10-19_1852.png)
+![Inline Group Container Outline](https://github.com/Servoy/12grid/wiki/screenshots/inlinegroup/2017-10-19_1852.png)
 
 ## Fixed Left/Right Section Size
 
@@ -18,9 +18,9 @@ You may force the **left** and or **right** section to a fixed width by setting 
 
 Setting a fixed size to a section is particoularly useful when you want to align multiple label and fields using multiple inline group containers.
 
-![Fixed Section width IMG](https://content.screencast.com/users/paronne/folders/Jing/media/d0d6179c-b151-417f-92c0-947f277758f6/2017-10-19_1921.png)
+![Fixed Section width IMG](https://github.com/Servoy/12grid/wiki/screenshots/inlinegroup/2017-10-19_1921.png)
 
-![Fixed Section width Outline](https://content.screencast.com/users/paronne/folders/Jing/media/609ea237-2e69-4cbe-a702-361a2bcdf393/2017-10-19_1922.png)
+![Fixed Section width Outline](https://github.com/Servoy/12grid/wiki/screenshots/inlinegroup/2017-10-19_1922.png)
 
 You can override the default sizes of the pre-defined values by adding the following CSS rules to the CSS styleSheet of your Solution.
 
@@ -54,9 +54,9 @@ You can of course decide also to add your own CSS class to set a specific width 
 
 You can enable a responsive behavior for the **left** section using the attribute **data-responsive** of the inline-group-container. You can select a breakpoint value (sm, md, lg) for which the left section will move into a new line when the screen size is smaller thane the breakpoint value; see the [Bootstrap CSS Media Query](https://getbootstrap.com/docs/3.0/css/#grid-media-queries) for the breakpoint values.
 
-![Responsive Section IMG](https://content.screencast.com/users/paronne/folders/Jing/media/eb85b611-00dd-420b-a16e-8d7cdbeac992/2017-10-19_1903.png)
+![Responsive Section IMG](https://github.com/Servoy/12grid/wiki/screenshots/inlinegroup/2017-10-19_1903.png)
 
-![Responsive Section Outline](https://content.screencast.com/users/paronne/folders/Jing/media/a78a8fb5-f16f-443e-ab6a-de94b63f8a35/2017-10-19_1901.png)
+![Responsive Section Outline](https://github.com/Servoy/12grid/wiki/screenshots/inlinegroup/2017-10-19_1901.png)
 
 ## Nesting Inline Group Containers
 
